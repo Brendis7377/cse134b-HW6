@@ -1,0 +1,62 @@
+---
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/projects/{{ project.slug }}/index.html"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ project.title }} | Brenda's Portfolio</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/theme.js" defer></script>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/theme.js" defer></script>
+
+    {% if project.slug == "portfolio-website" %}
+    <script src="/project-updates.js" defer></script>
+    {% endif %}
+</head>
+</head>
+<body>
+    {% include "header.njk" %}
+
+    <main>
+        <p><a href="/projects/">Back to projects</a></p>
+        <h2>{{ project.title }}</h2>
+        <p>{{ project.summary }}</p>
+        <p>{{ project.description }}</p>
+
+        {% if project.slug == "portfolio-website" %}
+        <section aria-labelledby="updates-heading">
+            <h3 id="updates-heading">What I’ve been working on</h3>
+            <p>
+                Curious how this site came together? You can check out my latest
+                changes and see the code on GitHub!
+            </p>
+            <p>
+                <a href="https://github.com/Brendis7377/cse134b-HW6/commits/main/">
+                    See all my updates on GitHub
+                </a>
+            </p>
+
+            <label id="updates-preference" hidden>
+                <input type="checkbox" id="show-more-updates">
+                Show up to five updates
+            </label>
+
+            <project-updates hidden>
+                <button type="button">Load updates</button>
+                <p role="status"></p>
+                <ul></ul>
+            </project-updates>
+        </section>
+        {% endif %}
+    </main>
+
+    {% include "footer.njk" %}
+</body>
+</html>

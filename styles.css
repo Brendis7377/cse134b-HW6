@@ -345,3 +345,22 @@ cat-facts.has-pink-border {
     border: 3px solid #e3337f;
     border-radius: 0.5rem;
 }
+
+iframe[title="Brenda's Resume"] {
+    max-width: 100%;
+}
+
+project-updates:not([hidden]) {
+    display: block;
+    margin-top: 0.75rem;
+}
+
+project-updates button {
+    background-color: var(--accent-color);
+    color: var(--button-text);
+    font: inherit;
+    border: 0;
+    border-radius: 0.3rem;
+    padding: 0.5rem 0.9rem;
+    cursor: pointer;
+}

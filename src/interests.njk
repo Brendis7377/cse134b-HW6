@@ -1,3 +1,6 @@
+---
+permalink: /interests.html
+---
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,19 +13,7 @@
 </head>
 
 <body>
-    <header>
-        <h1>Brenda's Portfolio Website</h1>
-
-        <nav>
-            <a href="index.html">Home Page</a>
-            <a href="about.html">About Me</a>
-            <a href="experience.html">Relevant Experience</a>
-            <a href="projects.html">Technical Projects</a>
-            <a href="interests.html">Interests</a>
-            <a href="contact.html">Contact Information</a>
-            <a href="experiments.html">HTML Experiments</a>
-        </nav>
-    </header>
+    {% include "header.njk" %}
 
     <main>
         <h2>Get to know my interests!</h2>
@@ -95,13 +86,6 @@
         </section>
     </main>
 
-    <footer>
-        <h3>Contact me</h3>
-            <p>
-                Feel free to take a look at any of these different platforms and 
-                contact me as well, I'd love to chat! 
-            </p>
-            <a href="contact.html"> Contact Information </a>
-    </footer>
+    {% include "footer.njk" %}
 </body>
 </html>

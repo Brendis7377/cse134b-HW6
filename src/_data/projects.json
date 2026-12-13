@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "utf8-analyzer",
+    "title": "UTF-8 Encoding and String Manipulation in C",
+    "summary": "A C program for analyzing text that contains multibyte characters.",
+    "description": "I implemented character validation, string length calculations, substring extraction, and byte index conversion. I used unit tests to verify the behavior."
+  },
+  {
+    "slug": "portfolio-website",
+    "title": "Personal Portfolio Website",
+    "summary": "A responsive website that showcases my projects, experience, and skills.",
+    "description": "I built the site with HTML, CSS, and JavaScript, added a theme toggle, and used Eleventy to share navigation and generate project pages."
+  },
+  {
+    "slug": "thera-nova",
+    "title": "Thera Nova — Refugee Health Platform",
+    "summary": "A nonprofit clinic website redesign focused on accessibility for refugee communities.",
+    "description": "I used interviews, surveys, and usability testing to inform Figma prototypes. I also explored ways to improve navigation and multilingual access."
+  }
+]
